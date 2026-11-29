@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"Success is the sum of small efforts, repeated day in and day out."</i><br>— Robert Collier</p>
+<p align="center"><i>"When something is important enough, you do it even if the odds are not in your favor."</i><br>— Elon Musk</p>
 <!-- QUOTE:END -->
