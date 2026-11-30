@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"When something is important enough, you do it even if the odds are not in your favor."</i><br>— Elon Musk</p>
+<p align="center"><i>"What is important is seldom urgent and what is urgent is seldom important."</i><br>— Dwight D. Eisenhower</p>
 <!-- QUOTE:END -->
