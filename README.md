@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"What is important is seldom urgent and what is urgent is seldom important."</i><br>— Dwight D. Eisenhower</p>
+<p align="center"><i>"Change is the law of life. And those who look only to the past or present are certain to miss the future."</i><br>— John F. Kennedy</p>
 <!-- QUOTE:END -->
