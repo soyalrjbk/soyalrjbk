@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"Change is the law of life. And those who look only to the past or present are certain to miss the future."</i><br>— John F. Kennedy</p>
+<p align="center"><i>"There are no shortcuts to any place worth going."</i><br>— Beverly Sills</p>
 <!-- QUOTE:END -->
