@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"There are no shortcuts to any place worth going."</i><br>— Beverly Sills</p>
+<p align="center"><i>"If you can't fly then run, if you can't run then walk, if you can't walk then crawl, but whatever you do you have to keep moving forward."</i><br>— Martin Luther King Jr.</p>
 <!-- QUOTE:END -->
