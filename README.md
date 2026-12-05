@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"If you can't fly then run, if you can't run then walk, if you can't walk then crawl, but whatever you do you have to keep moving forward."</i><br>— Martin Luther King Jr.</p>
+<p align="center"><i>"Don't let yesterday take up too much of today."</i><br>— Will Rogers</p>
 <!-- QUOTE:END -->
