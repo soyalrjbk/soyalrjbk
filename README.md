@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"Don't let yesterday take up too much of today."</i><br>— Will Rogers</p>
+<p align="center"><i>"A wise man will make more opportunities than he finds."</i><br>— Francis Bacon</p>
 <!-- QUOTE:END -->
