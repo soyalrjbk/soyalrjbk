@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"I have not failed. I've just found 10,000 ways that won't work."</i><br>— Thomas Edison</p>
+<p align="center"><i>"The best error message is the one that never shows up."</i><br>— Thomas Fuchs</p>
 <!-- QUOTE:END -->
