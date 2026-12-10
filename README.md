@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"The impediment to action advances action. What stands in the way becomes the way."</i><br>— Marcus Aurelius</p>
+<p align="center"><i>"The secret of change is to focus all of your energy, not on fighting the old, but on building the new."</i><br>— Dan Millman</p>
 <!-- QUOTE:END -->
