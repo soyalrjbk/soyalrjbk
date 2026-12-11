@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"The secret of change is to focus all of your energy, not on fighting the old, but on building the new."</i><br>— Dan Millman</p>
+<p align="center"><i>"First say to yourself what you would be; and then do what you have to do."</i><br>— Epictetus</p>
 <!-- QUOTE:END -->
