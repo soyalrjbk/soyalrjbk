@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"The best time to plant a tree was 20 years ago. The second best time is now."</i><br>— Chinese Proverb</p>
+<p align="center"><i>"Hope is a waking dream."</i><br>— Aristotle</p>
 <!-- QUOTE:END -->
