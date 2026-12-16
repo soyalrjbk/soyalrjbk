@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"It always seems impossible until it's done."</i><br>— Nelson Mandela</p>
+<p align="center"><i>"Science is a way of thinking much more than it is a body of knowledge."</i><br>— Carl Sagan</p>
 <!-- QUOTE:END -->
