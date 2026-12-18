@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"Done is the engine of more."</i><br>— Bre Pettis</p>
+<p align="center"><i>"A language that doesn't affect the way you think about programming is not worth knowing."</i><br>— Alan Perlis</p>
 <!-- QUOTE:END -->
