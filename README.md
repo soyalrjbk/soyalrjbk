@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"Never give up, for that is just the place and time that the tide will turn."</i><br>— Harriet Beecher Stowe</p>
+<p align="center"><i>"Talent is cheaper than table salt. What separates the talented individual from the successful one is a lot of hard work."</i><br>— Stephen King</p>
 <!-- QUOTE:END -->
