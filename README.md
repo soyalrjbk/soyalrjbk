@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"Talent is cheaper than table salt. What separates the talented individual from the successful one is a lot of hard work."</i><br>— Stephen King</p>
+<p align="center"><i>"Any sufficiently advanced technology is indistinguishable from magic."</i><br>— Arthur C. Clarke</p>
 <!-- QUOTE:END -->
