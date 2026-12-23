@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"We must believe that we are gifted for something, and that this thing must be attained."</i><br>— Marie Curie</p>
+<p align="center"><i>"Courage is knowing what not to fear."</i><br>— Plato</p>
 <!-- QUOTE:END -->
