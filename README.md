@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"Courage is knowing what not to fear."</i><br>— Plato</p>
+<p align="center"><i>"Discipline equals freedom."</i><br>— Jocko Willink</p>
 <!-- QUOTE:END -->
