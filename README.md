@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"Discipline equals freedom."</i><br>— Jocko Willink</p>
+<p align="center"><i>"I hated every minute of training, but I said, 'Don't quit. Suffer now and live the rest of your life as a champion.'"</i><br>— Muhammad Ali</p>
 <!-- QUOTE:END -->
