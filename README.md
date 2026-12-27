@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"Luck is what happens when preparation meets opportunity."</i><br>— Seneca</p>
+<p align="center"><i>"The greatest mistake you can make in life is to be continually fearing you will make one."</i><br>— Elbert Hubbard</p>
 <!-- QUOTE:END -->
