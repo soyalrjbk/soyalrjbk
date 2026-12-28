@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"The greatest mistake you can make in life is to be continually fearing you will make one."</i><br>— Elbert Hubbard</p>
+<p align="center"><i>"Never trust a computer you can't throw out a window."</i><br>— Steve Wozniak</p>
 <!-- QUOTE:END -->
