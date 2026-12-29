@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"Never trust a computer you can't throw out a window."</i><br>— Steve Wozniak</p>
+<p align="center"><i>"The question of whether a computer can think is no more interesting than the question of whether a submarine can swim."</i><br>— Edsger Dijkstra</p>
 <!-- QUOTE:END -->
