@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"The question of whether a computer can think is no more interesting than the question of whether a submarine can swim."</i><br>— Edsger Dijkstra</p>
+<p align="center"><i>"Smooth seas do not make skillful sailors."</i><br>— African Proverb</p>
 <!-- QUOTE:END -->
