@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"Smooth seas do not make skillful sailors."</i><br>— African Proverb</p>
+<p align="center"><i>"Imagination is more important than knowledge."</i><br>— Albert Einstein</p>
 <!-- QUOTE:END -->
