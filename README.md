@@ -27,5 +27,5 @@ I love turning ideas into web apps that are easy to use and genuinely helpful, b
 ---
 
 <!-- QUOTE:START -->
-<p align="center"><i>"You have to fight to reach your dream. You have to sacrifice and work hard for it."</i><br>— Lionel Messi</p>
+<p align="center"><i>"The expert in anything was once a beginner."</i><br>— Helen Hayes</p>
 <!-- QUOTE:END -->
